@@ -1,0 +1,11 @@
+cmake/
+Core/
+Drivers/
+FATFS/
+Middlewares/
+
+.mxproject
+startup_stm32f429xx.s
+STM32F429xx_FLASH.ld
+STM32F429xx_RAM.ld
+
