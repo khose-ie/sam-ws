@@ -1,3 +1,6 @@
 {
-    "cmake.sourceDirectory": "${workspaceFolder}/platform/nucleo-h563zi"
+    "cmake.sourceDirectory": [
+        "${workspaceFolder}/platform/nucleo-h563zi",
+        "${workspaceFolder}/platform/nucleo-f429zi"
+    ]
 }
