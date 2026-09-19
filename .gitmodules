@@ -1,9 +1,9 @@
 [submodule "smac"]
-	path = smac/smac
+	path = smac
 	url = https://github.com/khose-ie/smac.git
 [submodule "smac-threadx"]
-	path = smac/smac-threadx
+	path = smac-mw/os-threadx
 	url = https://github.com/khose-ie/smac-threadx.git
 [submodule "smac-stm32"]
-	path = smac/smac-stm32
+	path = smac-mw/mcu-stm32
 	url = https://github.com/khose-ie/smac-stm32.git
