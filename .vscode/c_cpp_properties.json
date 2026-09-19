@@ -5,7 +5,10 @@
             "includePath": [
                 "${workspaceFolder}/**"
             ],
-            "defines": [],
+            "defines": [
+                "HAL_CAN_MODULE_ENABLED",
+                "HAL_FDCAN_MODULE_ENABLED"
+            ],
             "compilerPath": "/opt/homebrew/bin/arm-none-eabi-gcc",
             "cStandard": "c17",
             "cppStandard": "c++14",
